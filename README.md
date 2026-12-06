@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:6C4CE0&height=190&section=header&text=Ahmed%20Fayez&fontSize=54&fontColor=FFFFFF&fontAlignY=40&desc=Flutter%20Developer%20%C2%B7%20iOS%20%26%20Android&descSize=20&descAlignY=64" alt="Ahmed Fayez - Flutter Developer, iOS and Android" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Ahmed%20Fayez&fontSize=54&fontColor=FFFFFF&fontAlignY=45&desc=Flutter%20Developer&descSize=22&descAlignY=68" alt="Ahmed Fayez - Flutter Developer" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=1F6FEB&center=true&vCenter=true&width=560&lines=Flutter+developer+%C2%B7+4%2B+years;iOS+%26+Android+from+one+codebase;Real-time+chat%2C+payments%2C+live+streaming" alt="Flutter developer, 4+ years, iOS and Android" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=1F6FEB&center=true&vCenter=true&width=560&lines=Flutter+developer+%C2%B7+4%2B+years;iOS+%26+Android+%C2%B7+Dart;Real-time+chat%2C+payments%2C+live+streaming" alt="Flutter developer, 4+ years, iOS and Android" />
 
 <br />
 
@@ -76,8 +76,8 @@ B.Sc. Computer Engineering & Automatic Control, Tanta University, 2018 – 2023
 ## GitHub
 
 <p>
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=AHMED-FAYEZ7&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats for AHMED-FAYEZ7" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AHMED-FAYEZ7&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AHMED-FAYEZ7&theme=tokyonight" alt="GitHub stats for AHMED-FAYEZ7" />
+<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AHMED-FAYEZ7&theme=tokyonight" alt="Most used languages" />
 </p>
 
 <p>
