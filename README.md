@@ -1,6 +1,17 @@
-# Ahmed Fayez
+<div align="center">
 
-**Flutter Developer · iOS & Android**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:6C4CE0&height=190&section=header&text=Ahmed%20Fayez&fontSize=54&fontColor=FFFFFF&fontAlignY=40&desc=Flutter%20Developer%20%C2%B7%20iOS%20%26%20Android&descSize=20&descAlignY=64" alt="Ahmed Fayez - Flutter Developer, iOS and Android" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=1F6FEB&center=true&vCenter=true&width=560&lines=Flutter+developer+%C2%B7+4%2B+years;iOS+%26+Android+from+one+codebase;Real-time+chat%2C+payments%2C+live+streaming" alt="Flutter developer, 4+ years, iOS and Android" />
+
+<br />
+
+<a href="https://www.linkedin.com/in/ahmed-fayez10/"><img src="https://img.shields.io/badge/LinkedIn-Ahmed%20Fayez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:ahmedfayez834@gmail.com"><img src="https://img.shields.io/badge/Email-ahmedfayez834%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://ahmed-fayez.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-ahmed--fayez.vercel.app-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<img src="https://komarev.com/ghpvc/?username=AHMED-FAYEZ7&label=Profile%20views&color=1F6FEB&style=for-the-badge" alt="Profile views" />
+
+</div>
 
 I build production mobile apps with Flutter: live streaming, real-time voice and chat, payments, and ride booking, shipped to the Play Store and the App Store.
 
@@ -12,6 +23,19 @@ I build production mobile apps with Flutter: live streaming, real-time voice and
 | **Open to** | Gulf roles · willing to relocate |
 
 ## Stack
+
+<p>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
+<img src="https://img.shields.io/badge/BLoC%20%2F%20Cubit-1E88E5?style=flat-square" alt="BLoC / Cubit" />
+<img src="https://img.shields.io/badge/Riverpod-2E86DE?style=flat-square" alt="Riverpod" />
+<img src="https://img.shields.io/badge/GetX-8E44AD?style=flat-square" alt="GetX" />
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+<img src="https://img.shields.io/badge/REST%20APIs-005571?style=flat-square" alt="REST APIs" />
+<img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square" alt="WebSockets" />
+<img src="https://img.shields.io/badge/Clean%20Architecture-6C4CE0?style=flat-square" alt="Clean Architecture" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+</p>
 
 Flutter · Dart · BLoC/Cubit · Riverpod · GetX · Firebase · REST APIs · WebSockets · Clean Architecture · Git
 
@@ -48,6 +72,17 @@ Apps delivered end to end for clients across industries: UI, API integration, te
 ## Education
 
 B.Sc. Computer Engineering & Automatic Control, Tanta University, 2018 – 2023
+
+## GitHub
+
+<p>
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=AHMED-FAYEZ7&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats for AHMED-FAYEZ7" />
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AHMED-FAYEZ7&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<p>
+<img src="https://streak-stats.demolab.com?user=AHMED-FAYEZ7&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
 
 ## Contact
 
